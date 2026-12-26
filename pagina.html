@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .menu {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        .menu li {
+            display: block;
+            transition: .5s;
+        }
+
+        .menu li a {
+            text-decoration: none;
+            color: #333;
+            padding: 8px 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+
+        .menu:hover li {
+            filter: blur(5px);
+        }
+
+        .menu li:hover {
+            filter: blur(0px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <ul class="menu">
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Contatos</a></li>
+            <li><a href="#">Sobre</a></li>
+        </ul>
+    </div>
+</body>
+</html>
